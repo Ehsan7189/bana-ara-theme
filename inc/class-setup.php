@@ -26,7 +26,7 @@ class Setup {
 		);
 		wp_enqueue_script(
 			'bana-ara-main-script',
-			get_template_directory_uri() . '/assets/js/main.js',
+			get_template_directory_uri() . '/assets/js/main-script.js',
 			array(),
 			wp_get_theme()->get( 'Version' ),
 			true
