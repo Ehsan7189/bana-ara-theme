@@ -1,0 +1,12 @@
+:root {
+    --green: #34483D;
+    --stone: #A3A18F;
+    --bronze: #C5A572;
+    --cream: #F3F0E9;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--green);
+}
