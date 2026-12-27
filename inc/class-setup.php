@@ -13,7 +13,8 @@ class Setup {
 		add_theme_support( 'custom-logo' );
 		// navigation bar
 		register_nav_menus( array(
-			'primary' => __( 'منوی اصلی', 'banaara' ),
+			'primary' => __( 'منوی اصلی', 'bana-ara' ),
+			'footer' => __( 'منوی فوتر', 'bana-ara' ),
 		) );
 	}
 	public function assets() {
