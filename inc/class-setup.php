@@ -18,10 +18,10 @@ class Setup {
 	}
 	public function assets() {
 		wp_enqueue_style(
-			'banaara-main',
+			'bana-ara-main',
 			get_template_directory_uri() . '/assets/css/main-style.css',
 			array(),
 			wp_get_theme()->get( 'Version' )
-		)
+		);
 	}
 }
