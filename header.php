@@ -27,5 +27,6 @@
                     'fallback_cb'    => false,
             ) ); ?>
         </nav>
+        <a class="btn" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">درخواست مشاوره</a>
     </div>
 </header>
