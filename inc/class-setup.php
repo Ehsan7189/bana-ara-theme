@@ -16,4 +16,7 @@ class Setup {
 			'primary' => __( 'منوی اصلی', 'banaara' ),
 		) );
 	}
+	public function assets() {
+		
+	}
 }
