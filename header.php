@@ -19,5 +19,13 @@
                 <a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
             <?php endif; ?>
         </div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">منو</button>
+        <nav id="main-nav" class="main-nav">
+            <?php wp_nav_menu( array(
+                    'theme_location' => 'primary',
+                    'container'      => false,
+                    'fallback_cb'    => false,
+            ) ); ?>
+        </nav>
     </div>
 </header>
