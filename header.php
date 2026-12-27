@@ -9,3 +9,15 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
+
+<header class="site-header">
+    <div class="header-row container">
+        <div class="logo">
+            <?php if ( has_custom_logo() ) : ?>
+                <?php the_custom_logo(); ?>
+            <?php else : ?>
+                <a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
+            <?php endif; ?>
+        </div>
+    </div>
+</header>
