@@ -24,5 +24,12 @@ class Setup {
 			array(),
 			wp_get_theme()->get( 'Version' )
 		);
+		wp_enqueue_script(
+			'bana-ara-main',
+			get_template_directory_uri() . '/assets/js/main.js',
+			array(),
+			wp_get_theme()->get( 'Version' ),
+			true
+		);
 	}
 }
