@@ -7,5 +7,12 @@ class Setup {
 		add_action( 'wp_enqueue_scripts', array( $this, 'assets' ) );
 	}
 
-	
+	public function supports() {
+		add_theme_support( 'title-tag' );
+		add_theme_support( 'post-thumbnails' );
+		add_theme_support( 'custom-logo' );
+		register_nav_menus( array(
+			'primary' => __( 'منوی اصلی', 'banaara' ),
+		) );
+	}
 }
