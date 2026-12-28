@@ -12,9 +12,17 @@
 	<div class="grid container">
 		<?php
 
-        $stats = array( '۱۵+' <= 'سال سابقه', '۱۲۰' <= 'پروژه', '۸۰٬۰۰۰' <= 'مترمربع ساخت' );
-
+        $stats = array( '۱۵+' => 'سال سابقه', '۱۲۰' => 'پروژه', '۸۰٬۰۰۰' => 'مترمربع ساخت' );
+        foreach ( $stats as $number => $label ) :
         ?>
+        <div class="stat">
+            <strong>
+                <?= esc_html( $number ); ?>
+            </strong>
+            <span>
+                <?= esc_html( $label ); ?>
+            </span>
+        </div>
 	</div>
 </section>
 <?php get_footer(); ?>
