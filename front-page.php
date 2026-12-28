@@ -33,6 +33,24 @@
         <p>از نقشه تا تحویل کلید، کنار شما هستیم.</p>
     </div>
 </section>
+
+<section class="section">
+    <div class="container">
+        <h2>خدمات</h2>
+        <?php $services = array( 'طراحی', 'اجرا', 'بازسازی' )  ?>
+        <div class="grid">
+            <?php
+            foreach ( $services as $service ) :
+            ?>
+            <div class="card">
+                <h3>
+                    <?= esc_html( $service ); ?>
+                </h3>
+            </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
 <?php get_footer(); ?>
 
 
