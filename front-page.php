@@ -64,6 +64,17 @@
         </ol>
     </div>
 </section>
+
+
+<section class="section">
+    <div class="container">
+        <h2>آخرین نوشته‌ها</h2>
+        
+        <div class="grid">
+
+        </div>
+    </div>
+</section>
 <?php get_footer(); ?>
 
 
