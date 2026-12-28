@@ -78,7 +78,13 @@
 
         ?>
         <div class="grid">
-
+            <?php while ( $posts_query->have_posts() ) : $posts_query->the_post(); ?>
+            <articla class="card">
+                <?php the_post_thumbnail("medium"); ?>
+                <h3><a href="<?php the_permalink(); ?>"><?php the_title() ?></a></h3>
+                <?php the_excerpt(); ?>
+            </articla>
+            <?php endwhile; ?>
         </div>
     </div>
 </section>
