@@ -10,7 +10,11 @@
 
 <section class="section">
 	<div class="grid container">
-		
+		<?php
+
+        $stats = array( '۱۵+' <= 'سال سابقه', '۱۲۰' <= 'پروژه', '۸۰٬۰۰۰' <= 'مترمربع ساخت' );
+
+        ?>
 	</div>
 </section>
 <?php get_footer(); ?>
