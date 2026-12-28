@@ -89,6 +89,14 @@
         <?php wp_reset_postdata(); ?>
     </div>
 </section>
+
+<section class="cta">
+    <div class="container">
+        <h2>پروژه‌ای در ذهن دارید؟</h2>
+        <a class="btn" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">با ما صحبت کنید</a>
+    </div>
+</section>
+
 <?php get_footer(); ?>
 
 
