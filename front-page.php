@@ -23,7 +23,15 @@
                 <?= esc_html( $label ); ?>
             </span>
         </div>
+        <?php endforeach; ?>
 	</div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>درباره بناآرا</h2>
+        <p>از نقشه تا تحویل کلید، کنار شما هستیم.</p>
+    </div>
 </section>
 <?php get_footer(); ?>
 
