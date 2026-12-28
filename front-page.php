@@ -69,7 +69,14 @@
 <section class="section">
     <div class="container">
         <h2>آخرین نوشته‌ها</h2>
-        
+        <?php
+
+        $posts_query=new WP_Query( array(
+                'posts_per_page' => 3,
+            'ignore_sticky_posts' => true,
+        ))
+
+        ?>
         <div class="grid">
 
         </div>
