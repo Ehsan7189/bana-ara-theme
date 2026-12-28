@@ -51,6 +51,19 @@
         </div>
     </div>
 </section>
+
+
+<section class="section">
+    <div class="container">
+        <h2>مراحل همکاری</h2>
+        <ol>
+            <li>مشاوره</li>
+            <li>طراحی</li>
+            <li>اجرا</li>
+            <li>تحویل</li>
+        </ol>
+    </div>
+</section>
 <?php get_footer(); ?>
 
 
