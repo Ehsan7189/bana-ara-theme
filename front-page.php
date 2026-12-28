@@ -86,6 +86,7 @@
             </articla>
             <?php endwhile; ?>
         </div>
+        <?php wp_reset_postdata(); ?>
     </div>
 </section>
 <?php get_footer(); ?>
