@@ -11,6 +11,7 @@
 			</article>
 		<?php endwhile; ?>
 	</div>
+	<?php the_posts_pagination(); ?>
 </main>
 
 <?php get_footer(); ?>
